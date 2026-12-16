@@ -2,11 +2,14 @@
 
 Fun facts:
 * i love:
-  * open source culture
-  * qt
-  * linux ricing
+  * OSS
+  * microservices
+  * linux
   * pretty girls
+    
 * i hate:
   * gtk
   * subscriptions
   * microsoft
+  * 2FA
+  * php
